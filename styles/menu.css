@@ -1,0 +1,17 @@
+.menu {
+    background-color: #354a83;
+    border-bottom: 4px solid #068a4e;
+    margin-top: 15px;
+    padding: 12px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 15px;
+    display: inline-block;
+}
+
+.menu a:hover {
+    background-color: #068a4e;
+}

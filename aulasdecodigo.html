@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="dc.date" content="2026-11-30"/>
+		<meta name="dc.creator" content="Lucas"/>
+		<meta name="dc.subject" content="Aulas de códigos"/>
+		<meta name="dc.language" content="pt-br"/>
+		
+		<title>Aulas de Códigos</title>
+		
+		<link rel="stylesheet" href="styles/index.css">
+		<link rel="stylesheet" href="styles/header.css">
+		<link rel="stylesheet" href="styles/menu.css">
+		<link rel="stylesheet" href="styles/footer.css">
+	</head>
+
+	<body>
+		<header class="header">
+			<a id="topo" href="https://unb.br/" target="_blank">
+				<img src="imagem/unb1.png" alt="Logo UnB">
+			</a>
+
+			<h1>Faculdade de Ciência da Informação</h1>
+			<h2>Curso de Biblioteconomia</h2>
+			<h2>Redes de Informação e Transferência de Dados</h2>
+
+			<nav class="menu">
+				<a href="index.html">Home</a>
+				<a href="aulasdecodigo.html">Aulas de Códigos</a>
+				<a href="bibliografia.html">Bibliografia</a>
+				<a href="sobre.html">Sobre nós</a>
+			</nav>
+		</header>
+
+		<main>
+
+			<h3>Exemplo de código PREMIS em XML</h3>
+			<p>Escrever aqui a explicação do exemplo.</p>
+
+			<!-- Tag para exibir texto pré-formatado, nesse caso apresentando XML -->
+			<pre>
+				&lt;premis:premis xmlns:premis="http://www.loc.gov/premis/v3"
+					xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.0"&gt;
+				&lt;premis:object xsi:type="premis:file"&gt;
+					&lt;premis:objectIdentifier&gt;
+					&lt;premis:objectIdentifierType&gt;...&lt;/premis:objectIdentifierType&gt;
+					&lt;premis:objectIdentifierValue&gt;...&lt;/premis:objectIdentifierValue&gt;
+					&lt;/premis:objectIdentifier&gt;
+					&lt;premis:objectCharacteristics&gt;
+					&lt;premis:format&gt;
+						&lt;premis:formatDesignation&gt;
+						&lt;premis:formatName&gt;...&lt;/premis:formatName&gt;
+						&lt;/premis:formatDesignation&gt;
+					&lt;/premis:format&gt;
+					&lt;/premis:objectCharacteristics&gt;
+				&lt;/premis:object&gt;
+				&lt;/premis:premis&gt;
+			</pre>
+
+			<hr>
+
+			<table width="25%">
+				<tr bgcolor="#354a83">
+					<th>Responsável pela página</th>
+					<th>Dados (XML)</th>
+				</tr>
+				<tr align="center">
+					<td>Lucas</td>
+					<td><a href="#">Acesse</a></td>
+				</tr>
+			</table>
+
+			<a class="botao-topo" href="#topo" title="Voltar ao topo">&uarr;</a>
+		</main>
+
+		<footer class="footer">
+			<div class="footer-content">
+				<img src="imagem/unb1.png" alt="Logo UnB">
+				<p>&copy; 2026 Redes e Transferência de Dados. Prof. Dr. Márcio Bezerra</p>
+				<nav class="footer-nav">
+					<a href="sobre.html">Sobre nós</a>
+					<a href="https://www.unb.br" target="_blank">Universidade de Brasília</a>
+					<a href="https://fci.unb.br" target="_blank">Faculdade de Ciência da Informação</a>
+				</nav>
+			</div>
+		</footer>
+	</body>
+</html>

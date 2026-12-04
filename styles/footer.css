@@ -1,0 +1,36 @@
+.footer {
+    background-color: #354a83;
+    border-top: 4px solid #068a4e;
+    color: #fff;
+    padding: 20px 90px 20px 20px;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer img {
+    width: 120px;
+    height: 60px;
+    background-color: #fff;
+    padding: 5px;
+}
+
+.footer-nav {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 4px;
+}
+
+.footer-nav a:hover {
+    text-decoration: underline;
+}

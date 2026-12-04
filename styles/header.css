@@ -1,0 +1,22 @@
+.header {
+    background-color: #fff;
+    text-align: center;
+}
+
+.header img {
+    width: 200px;
+    height: 100px;
+    margin-top: 15px;
+}
+
+.header h1 {
+    color: #354a83;
+    font-size: 30px;
+    padding: 10px;
+}
+
+.header h2 {
+    color: #068a4e;
+    font-size: 18px;
+    padding: 3px;
+}
