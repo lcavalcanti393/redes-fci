@@ -3,7 +3,7 @@ Projeto final da disciplina de Redes de Informação e Transferência de Dados, 
 
 Projeto desenvolvido somente com HTML e CSS.
 
-##Composição do Grupo
+## Composição do Grupo
 
 - Denner Alves Dias
 - Lucas Miranda Cavalcanti
