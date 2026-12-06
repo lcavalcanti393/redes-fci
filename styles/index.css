@@ -129,9 +129,9 @@ section.cards {
 }
 
 section.cards div {
-    width: 20%;
-    max-width: 350px;
-    margin: 2em;
+    flex: 1 1 230px;
+    max-width: 320px;
+    margin: 0;
     box-sizing: border-box;
     padding: 15px;
     text-align: center;
@@ -161,3 +161,46 @@ section.cards div span{
     font-size: 18px;
     color: #62656d;
 }
+
+@media screen and (max-width: 361px) {
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    main {
+        width: 96%;
+        padding: 25px;
+    }
+
+    main header {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    main h2 {
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+
+    section.cards div {
+
+        padding: 10px;
+        width: 50%;
+    }
+
+    section.cards div img {
+        max-width: 150px;
+        max-height: 150px;
+    }
+
+    section.cards div h1 {
+        font-size: 24px;
+    }
+
+    section.cards div span {
+        font-size: 16px;
+    }
+
+}
+
