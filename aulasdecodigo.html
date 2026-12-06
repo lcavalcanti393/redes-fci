@@ -28,7 +28,7 @@
 
 			<nav class="menu">
 				<a href="index.html">Home</a>
-				<a href="aulasdecodigo.html">Aulas de Códigos</a>
+				<a href="aulasdecodigo.html">Códigos XML</a>
 				<a href="bibliografia.html">Bibliografia</a>
 				<a href="sobre.html">Sobre nós</a>
 			</nav>
@@ -36,26 +36,159 @@
 
 		<main>
 
-			<h3>Exemplo de código PREMIS em XML</h3>
-			<p>Escrever aqui a explicação do exemplo.</p>
+			<h3>Primeiro exemplo de código PREMIS em XML</h3>
+			<p>O código XML abaixo representa a entidade Object do padrão <strong>PREMIS 3.0</strong>, descrevendo um arquivo digital por meio de seus identificadores, nível de preservação e características técnicas como integridade, tamanho e formato.</p>
 
 			<!-- Tag para exibir texto pré-formatado, nesse caso apresentando XML -->
 			<pre>
 				&lt;premis:premis xmlns:premis="http://www.loc.gov/premis/v3"
-					xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.0"&gt;
-				&lt;premis:object xsi:type="premis:file"&gt;
-					&lt;premis:objectIdentifier&gt;
-					&lt;premis:objectIdentifierType&gt;...&lt;/premis:objectIdentifierType&gt;
-					&lt;premis:objectIdentifierValue&gt;...&lt;/premis:objectIdentifierValue&gt;
-					&lt;/premis:objectIdentifier&gt;
-					&lt;premis:objectCharacteristics&gt;
-					&lt;premis:format&gt;
-						&lt;premis:formatDesignation&gt;
-						&lt;premis:formatName&gt;...&lt;/premis:formatName&gt;
-						&lt;/premis:formatDesignation&gt;
-					&lt;/premis:format&gt;
-					&lt;/premis:objectCharacteristics&gt;
-				&lt;/premis:object&gt;
+								xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+								version="3.0"&gt;
+
+					&lt;premis:object xsi:type="premis:file"&gt;
+
+						&lt;premis:objectIdentifier&gt;
+							&lt;premis:objectIdentifierType&gt;UUID&lt;/premis:objectIdentifierType&gt;
+							&lt;premis:objectIdentifierValue&gt;f47ac10b-58cc-4372-a567-0e02b2c3d479&lt;/premis:objectIdentifierValue&gt;
+						&lt;/premis:objectIdentifier&gt;
+
+						&lt;premis:preservationLevel&gt;
+							&lt;premis:preservationLevelValue&gt;bit-level&lt;/premis:preservationLevelValue&gt;
+						&lt;/premis:preservationLevel&gt;
+
+						&lt;premis:objectCharacteristics&gt;
+							&lt;premis:compositionLevel&gt;0&lt;/premis:compositionLevel&gt;
+
+							&lt;premis:fixity&gt;
+								&lt;premis:messageDigestAlgorithm&gt;SHA-256&lt;/premis:messageDigestAlgorithm&gt;
+								&lt;premis:messageDigest&gt;e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855&lt;/premis:messageDigest&gt;
+							&lt;/premis:fixity&gt;
+
+							&lt;premis:size&gt;1048576&lt;/premis:size&gt;
+
+							&lt;premis:format&gt;
+								&lt;premis:formatDesignation&gt;
+									&lt;premis:formatName&gt;image/tiff&lt;/premis:formatName&gt;
+									&lt;premis:formatVersion&gt;6.0&lt;/premis:formatVersion&gt;
+								&lt;/premis:formatDesignation&gt;
+							&lt;/premis:format&gt;
+
+						&lt;/premis:objectCharacteristics&gt;
+
+					&lt;/premis:object&gt;
+
+				&lt;/premis:premis&gt;
+			</pre>
+
+			<h3>Segundo exemplo de código PREMIS em XML</h3>
+			<p>O código XML representa um registro de preservação digital no padrão <strong>PREMIS 3.0</strong>, contemplando três entidades: <strong>Object, Event e Agent</strong>. O exemplo descreve um arquivo PDF preservado, o evento de verificação de sua integridade (Checksum/Fixity Check) e o software responsável pela execução dessa verificação (Archivematica).</p>
+
+			<pre>
+				&lt;premis:premis xmlns:premis="http://www.loc.gov/premis/v3"
+								xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+								xsi:schemaLocation="http://www.loc.gov/premis/v3 http://www.loc.gov/standards/premis/v3/premis-3-0.xsd"
+								version="3.0"&gt;
+
+					&lt;!-- ENTIDADE OBJETO (Arquivo PDF preservado) --&gt;
+					&lt;premis:object xsi:type="premis:file"&gt;
+
+						&lt;premis:objectIdentifier&gt;
+							&lt;premis:objectIdentifierType&gt;UUID&lt;/premis:objectIdentifierType&gt;
+							&lt;premis:objectIdentifierValue&gt;9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d&lt;/premis:objectIdentifierValue&gt;
+						&lt;/premis:objectIdentifier&gt;
+
+						&lt;premis:preservationLevel&gt;
+							&lt;premis:preservationLevelValue&gt;full&lt;/premis:preservationLevelValue&gt;
+							&lt;premis:preservationLevelRole&gt;requirement&lt;/premis:preservationLevelRole&gt;
+						&lt;/premis:preservationLevel&gt;
+
+						&lt;premis:objectCharacteristics&gt;
+							&lt;premis:compositionLevel&gt;0&lt;/premis:compositionLevel&gt;
+
+							&lt;premis:fixity&gt;
+								&lt;premis:messageDigestAlgorithm&gt;SHA-256&lt;/premis:messageDigestAlgorithm&gt;
+								&lt;premis:messageDigest&gt;ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad&lt;/premis:messageDigest&gt;
+							&lt;/premis:fixity&gt;
+
+							&lt;premis:size&gt;245892&lt;/premis:size&gt;
+
+							&lt;premis:format&gt;
+								&lt;premis:formatDesignation&gt;
+									&lt;premis:formatName&gt;Portable Document Format&lt;/premis:formatName&gt;
+									&lt;premis:formatVersion&gt;1.7&lt;/premis:formatVersion&gt;
+								&lt;/premis:formatDesignation&gt;
+
+								&lt;premis:formatRegistry&gt;
+									&lt;premis:formatRegistryName&gt;PRONOM&lt;/premis:formatRegistryName&gt;
+									&lt;premis:formatRegistryKey&gt;fmt/276&lt;/premis:formatRegistryKey&gt;
+								&lt;/premis:formatRegistry&gt;
+							&lt;/premis:format&gt;
+						&lt;/premis:objectCharacteristics&gt;
+
+						&lt;premis:originalName&gt;relatorio_final_2026.pdf&lt;/premis:originalName&gt;
+
+						&lt;!-- Relacionamento com o evento de verificação de integridade --&gt;
+						&lt;premis:relationship&gt;
+							&lt;premis:relationshipType&gt;execution&lt;/premis:relationshipType&gt;
+							&lt;premis:relationshipSubType&gt;has event&lt;/premis:relationshipSubType&gt;
+
+							&lt;premis:relatedEventIdentifier&gt;
+								&lt;premis:relatedEventIdentifierType&gt;UUID&lt;/premis:relatedEventIdentifierType&gt;
+								&lt;premis:relatedEventIdentifierValue&gt;e49b8a12-1102-4211-a89c-51290bbfa111&lt;/premis:relatedEventIdentifierValue&gt;
+							&lt;/premis:relatedEventIdentifier&gt;
+						&lt;/premis:relationship&gt;
+
+					&lt;/premis:object&gt;
+
+					&lt;!-- ENTIDADE EVENTO (Verificação de integridade) --&gt;
+					&lt;premis:event&gt;
+
+						&lt;premis:eventIdentifier&gt;
+							&lt;premis:eventIdentifierType&gt;UUID&lt;/premis:eventIdentifierType&gt;
+							&lt;premis:eventIdentifierValue&gt;e49b8a12-1102-4211-a89c-51290bbfa111&lt;/premis:eventIdentifierValue&gt;
+						&lt;/premis:eventIdentifier&gt;
+
+						&lt;premis:eventType&gt;fixity check&lt;/premis:eventType&gt;
+						&lt;premis:eventDateTime&gt;2026-12-06T14:30:00Z&lt;/premis:eventDateTime&gt;
+
+						&lt;premis:eventDetailInformation&gt;
+							&lt;premis:eventDetail&gt;Programmatic verification of SHA-256 message digest&lt;/premis:eventDetail&gt;
+						&lt;/premis:eventDetailInformation&gt;
+
+						&lt;premis:eventOutcomeInformation&gt;
+							&lt;premis:eventOutcome&gt;pass&lt;/premis:eventOutcome&gt;
+
+							&lt;premis:eventOutcomeDetail&gt;
+								&lt;premis:eventOutcomeDetailNote&gt;Checksum matches stored value. File integrity intact.&lt;/premis:eventOutcomeDetailNote&gt;
+							&lt;/premis:eventOutcomeDetail&gt;
+						&lt;/premis:eventOutcomeInformation&gt;
+
+						&lt;premis:linkingAgentIdentifier&gt;
+							&lt;premis:linkingAgentIdentifierType&gt;UUID&lt;/premis:linkingAgentIdentifierType&gt;
+							&lt;premis:linkingAgentIdentifierValue&gt;ag-archivematica-v1-13&lt;/premis:linkingAgentIdentifierValue&gt;
+						&lt;/premis:linkingAgentIdentifier&gt;
+
+						&lt;premis:linkingObjectIdentifier&gt;
+							&lt;premis:linkingObjectIdentifierType&gt;UUID&lt;/premis:linkingObjectIdentifierType&gt;
+							&lt;premis:linkingObjectIdentifierValue&gt;9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d&lt;/premis:linkingObjectIdentifierValue&gt;
+						&lt;/premis:linkingObjectIdentifier&gt;
+
+					&lt;/premis:event&gt;
+
+					&lt;!-- ENTIDADE AGENTE (Software de preservação) --&gt;
+					&lt;premis:agent&gt;
+
+						&lt;premis:agentIdentifier&gt;
+							&lt;premis:agentIdentifierType&gt;UUID&lt;/premis:agentIdentifierType&gt;
+							&lt;premis:agentIdentifierValue&gt;ag-archivematica-v1-13&lt;/premis:agentIdentifierValue&gt;
+						&lt;/premis:agentIdentifier&gt;
+
+						&lt;premis:agentName&gt;Archivematica Storage Service&lt;/premis:agentName&gt;
+						&lt;premis:agentType&gt;software&lt;/premis:agentType&gt;
+						&lt;premis:agentVersion&gt;1.13.2&lt;/premis:agentVersion&gt;
+
+					&lt;/premis:agent&gt;
+
 				&lt;/premis:premis&gt;
 			</pre>
 
