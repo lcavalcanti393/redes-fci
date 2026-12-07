@@ -118,7 +118,7 @@ table td {
 }
 
 section.cards {
-
+    margin-top: 25px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -143,9 +143,9 @@ section.cards div {
 }
 
 section.cards div img {
-    margin: 100px 0px 10x 0px;
-    height: 300px;
-    width: 300px;
+    margin: 10px 0px 10px 0px;
+    height: 250px;
+    width: 250px;
     border-radius: 50%;
     object-fit: cover;
     box-shadow: 5px 5px 12px 5px #575252;
