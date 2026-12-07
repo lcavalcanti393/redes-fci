@@ -57,6 +57,19 @@ main a {
     color: #354a83;
 }
 
+dl {
+    margin-left: 20px;
+}
+
+dt {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+dd {
+    margin-left: 40px;
+}
+
 pre {
     background-color: #eee;
     border: 1px solid #ccc;

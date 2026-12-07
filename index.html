@@ -100,9 +100,55 @@
 			<p>Segundo Caplan (2009), traduzido por Corrêa e Silva Júnior (2021, p. 5), preservar para assegurar que os objetos digitais permaneçam viáveis e renderizáveis (ou seja, que possam ser lidos a partirde mídias e exibidos, executados ou interpretados por um software) e garantir que os objetos não sejam modificados por descuido e que as alterações legítimas sejam documentadas.
 
 			<h3>Objetivos e Metodologia</h3>
-			<p>O objetivo do grupo é buscar a nota máxima na disciplina, extrair o maior proveito que puder com êxito e excelência</p>
+			<p>O objetivo deste trabalho é apresentar o padrão de metadados de preservação PREMIS: seus conceitos, suas entidades, seus elementos XML e uma comparação com o Dublin Core. A escolha também se deve ao interesse do grupo pela área de tecnologia, para aproveitar ao máximo o conteúdo da disciplina.</p>
 
-			<p>Para este trabalho, utilizamos uma metodologia baseada em análise bibliográfica de alguns trabalhos sobre PREMIS, Dublin Core e XML.</p>
+			<p>Para este trabalho, utilizamos uma metodologia baseada em análise bibliográfica de alguns trabalhos sobre PREMIS, Dublin Core, OAI e XML.</p>
+
+			<h3>Rede</h3>
+			<p>A arquitetura de rede utilizada no projeto é baseada em Cliente/Servidor.</p>
+
+			<h3>Ferramentas e Tecnologias</h3>
+			<p>As ferramentas e tecnologias usadas no projeto incluem: </p>
+			<ul>
+				<li>Notepad++ e VSCode</li>
+				<li>HTML5</li>
+				<li>CSS3</li>
+					<ul>
+						<li>Flexbox</li>
+						<li>Media Queries (Responsividade)</li>
+					</ul>
+				<li>Metadados</li>
+					<ul>
+						<li>PREMIS</li>
+						<li>Dublin Core</li>
+					</ul>
+				<li>Git</li>
+				<li>GitHub</li>
+			</ul>
+
+			<h3>Padrão OAI</h3>
+			<p>O PREMIS e o Dublin Core têm ligação com o OAI-PMH (Open Archives Initiative Protocol for Metadata Harvesting), protocolo de interoperabilidade. Ele funciona no modelo cliente/servidor: o provedor de serviços (cliente) faz um pedido pela internet e o provedor de dados (servidor) responde em XML. Esse pedido é feito através de verbos, que explicamos abaixo:</p>
+
+			<dl>
+				<dt>Identify</dt>
+				<dd>Mostra as informações do repositório, como o nome, o endereço e quem é o responsável. No nosso trabalho, seria o caso da Library of Congress, que mantém o padrão PREMIS.</dd>
+
+				<dt>ListMetadataFormats</dt>
+				<dd>Lista os formatos de metadados que o repositório oferece. O Dublin Core (oai_dc) é obrigatório em todo repositório OAI-PMH, e o PREMIS pode ser oferecido como formato extra, já que possui um esquema XML (premis.xsd).</dd>
+
+				<dt>ListSets</dt>
+				<dd>Lista as coleções (conjuntos) em que o repositório organiza os seus registros.</dd>
+
+				<dt>ListIdentifiers</dt>
+				<dd>Traz apenas os identificadores dos registros, sem os metadados completos.</dd>
+
+				<dt>ListRecords</dt>
+				<dd>Coleta vários registros completos de uma vez. Um software de preservação como o Archivematica, que gera metadados PREMIS em grande quantidade, é um exemplo de onde essa coleta faria sentido.</dd>
+
+				<dt>GetRecord</dt>
+				<dd>Busca um único registro pelo seu identificador e no formato escolhido, por exemplo um documento como o "Entendendo o PREMIS".</dd>
+			</dl>
+
 
 			<h3>Elementos XML</h3>
 
@@ -345,6 +391,10 @@
 				<tr align="center">
 					<td>Elementos Dublin Core</td>
 					<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/" target="_blank">Link</a></td>
+				</tr>
+				<tr align="center">
+					<td>Padrão OAI-PMH</td>
+					<td><a href="https://www.openarchives.org/OAI/openarchivesprotocol.html" target="_blank">Link</a></td>
 				</tr>
 			</table>
 
