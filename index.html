@@ -102,173 +102,227 @@
 			<h3>Objetivos e Metodologia</h3>
 			<p>O objetivo do grupo é buscar a nota máxima na disciplina, extrair o maior proveito que puder com êxito e excelência</p>
 
-			<p>Para este trabalho, utilizamos uma metodologia baseada em análise bibliográfica de alguns trabalhos sobre PREMIS e XML.</p>
+			<p>Para este trabalho, utilizamos uma metodologia baseada em análise bibliográfica de alguns trabalhos sobre PREMIS, Dublin Core e XML.</p>
 
 			<h3>Elementos XML</h3>
 
-			<table width="25%">
+			<table class="tabela-premis">
 				<thead>
 					<tr bgcolor="#354a83">
 						<th>Elemento PREMIS</th>
 						<th>Dado XML</th>
 						<th>Descrição</th>
+						<th>Dublin Core</th>
+						<th>Relação</th>
 					</tr>
 				</thead>
 				<tbody>
 					<tr class="numeracao">
-						<td colspan="3" >1. Object – Unidade Discreta de Informação Digital</td>
+						<td colspan="5">1. Object – Unidade Discreta de Informação Digital</td>
 					</tr>
 
 					<tr>
-						<td width="40%">1.1 objectIdentifier</td>
+						<td>1.1 objectIdentifier</td>
 						<td></td>
 						<td>Identificador do objeto</td>
+						<td>dc:identifier</td>
+						<td>Equivalente: os dois identificam o recurso de forma única</td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>objectIdentifierType</td>
 						<td>Tipo de identificador</td>
+						<td></td>
+						<td></td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>objectIdentifierValue</td>
 						<td>Valor do identificador</td>
+						<td></td>
+						<td></td>
 					</tr>
 
 					<tr>
 						<td>1.2 objectCategory</td>
 						<td></td>
 						<td>Categoria do objeto</td>
+						<td>dc:type</td>
+						<td>Parcial: o DC indica o gênero do recurso (texto, imagem), não se é arquivo ou representação</td>
 					</tr>
 
 					<tr>
 						<td>1.3 preservationLevel</td>
 						<td></td>
 						<td>Nível de preservação</td>
+						<td>—</td>
+						<td>Sem correspondência no DC</td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>preservationLevelValue</td>
 						<td>Valor do nível de preservação</td>
+						<td></td>
+						<td></td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>preservationLevelRole</td>
 						<td>Papel do nível de preservação</td>
+						<td></td>
+						<td></td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>preservationLevelRationale</td>
 						<td>Justificativa do nível de preservação</td>
+						<td></td>
+						<td></td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>preservationLevelDateAssigned</td>
 						<td>Data de atribuição</td>
+						<td></td>
+						<td></td>
 					</tr>
 
 					<tr class="numeracao">
-						<td colspan="3">2. Event – Ação que envolve ou causa impacto em um objeto ou agente</td>
+						<td colspan="5">2. Event – Ação que envolve ou causa impacto em um objeto ou agente</td>
 					</tr>
 
 					<tr>
 						<td>2.1 eventIdentifier</td>
 						<td></td>
 						<td>Identificador do evento</td>
+						<td>—</td>
+						<td>Sem correspondência: o DC não descreve eventos</td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>eventIdentifierType</td>
 						<td>Tipo de identificador</td>
+						<td></td>
+						<td></td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>eventIdentifierValue</td>
 						<td>Valor do identificador</td>
+						<td></td>
+						<td></td>
 					</tr>
 
 					<tr>
 						<td>2.2 eventType</td>
 						<td></td>
 						<td>Tipo de evento</td>
+						<td>—</td>
+						<td>Sem correspondência no DC</td>
 					</tr>
 
 					<tr>
 						<td>2.3 eventDateTime</td>
 						<td></td>
 						<td>Data e hora do evento</td>
+						<td>dc:date</td>
+						<td>Parcial: o DC guarda uma data do ciclo de vida do recurso, mas não diz qual evento ocorreu</td>
 					</tr>
 
 					<tr class="numeracao">
-						<td colspan="3">3. Agent – Pessoa, organização ou software associado ao ciclo de vida do objeto</td>
+						<td colspan="5">3. Agent – Pessoa, organização ou software associado ao ciclo de vida do objeto</td>
 					</tr>
 
 					<tr>
 						<td>3.1 agentIdentifier</td>
 						<td></td>
 						<td>Identificador do agente</td>
+						<td>—</td>
+						<td>Sem correspondência no DC</td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>agentIdentifierType</td>
 						<td>Tipo de identificador</td>
+						<td></td>
+						<td></td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>agentIdentifierValue</td>
 						<td>Valor do identificador</td>
+						<td></td>
+						<td></td>
 					</tr>
 
 					<tr>
 						<td>3.2 agentName</td>
 						<td></td>
 						<td>Nome do agente</td>
+						<td>dc:creator<br>dc:contributor<br>dc:publisher</td>
+						<td>Parcial: o DC guarda o nome de quem criou, contribuiu ou publicou; não inclui softwares</td>
 					</tr>
 
 					<tr>
 						<td>3.3 agentType</td>
 						<td></td>
 						<td>Tipo de agente</td>
+						<td>—</td>
+						<td>Sem correspondência no DC</td>
 					</tr>
 
 					<tr class="numeracao">
-						<td colspan="3">4. Rights – Direitos ou permissões referentes a um objeto ou agente</td>
+						<td colspan="5">4. Rights – Direitos ou permissões referentes a um objeto ou agente</td>
 					</tr>
 
 					<tr>
 						<td>4.1 rightsStatement</td>
 						<td></td>
 						<td>Declaração de direitos</td>
+						<td>dc:rights</td>
+						<td>Parcial: no DC os direitos são texto livre; o PREMIS detalha as ações permitidas na preservação</td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>rightsStatementIdentifier</td>
 						<td>Identificador da declaração de direitos</td>
+						<td></td>
+						<td></td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>rightsBasis</td>
 						<td>Fundamento dos direitos</td>
+						<td></td>
+						<td></td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>copyrightInformation</td>
 						<td>Informações sobre direitos autorais</td>
+						<td></td>
+						<td></td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>licenseInformation</td>
 						<td>Informações sobre licença</td>
+						<td></td>
+						<td></td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>statuteInformation</td>
 						<td>Informações sobre legislação</td>
+						<td></td>
+						<td></td>
 					</tr>
 					<tr>
 						<td></td>
 						<td>rightsGranted</td>
 						<td>Direitos concedidos</td>
+						<td></td>
+						<td></td>
 					</tr>
 				</tbody>
 			</table>
@@ -287,6 +341,10 @@
 				<tr align="center">
 					<td>Elementos XML</td>
 					<td><a href="https://drive.google.com/file/d/1aJ8FxCUaJTl-BXDkoxMyrxcZo6v6he-c/view" target="_blank">Link</a></td>
+				</tr>
+				<tr align="center">
+					<td>Elementos Dublin Core</td>
+					<td><a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/" target="_blank">Link</a></td>
 				</tr>
 			</table>
 

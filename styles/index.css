@@ -117,6 +117,11 @@ table td {
     background-color: #354a83;
 }
 
+/* Tabela de elementos PREMIS (index.html) */
+.tabela-premis {
+    width: 95%;
+}
+
 section.cards {
     margin-top: 25px;
     display: flex;
@@ -160,6 +165,80 @@ section.cards div h1{
 section.cards div span{
     font-size: 18px;
     color: #62656d;
+}
+
+/* Tablets e celulares */
+@media screen and (max-width: 768px) {
+    main {
+        width: 94%;
+        margin: 15px auto;
+        padding: 15px;
+        word-wrap: break-word;
+    }
+
+    main h2 {
+        font-size: 24px;
+    }
+
+    main ul {
+        margin-left: 20px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    table th,
+    table td {
+        padding: 6px;
+    }
+
+    /* A tabela PREMIS tem 5 colunas: no celular ela rola para o lado */
+    .tabela-premis {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .tabela-premis td {
+        min-width: 140px;
+    }
+
+    header.header img {
+        width: 150px;
+        height: 75px;
+    }
+
+    header.header h1 {
+        font-size: 22px;
+    }
+
+    header.header h2 {
+        font-size: 16px;
+    }
+
+    nav.menu {
+        padding: 6px;
+    }
+
+    nav.menu a {
+        padding: 10px 8px;
+    }
+
+    footer.footer {
+        padding: 20px 20px 80px 20px;
+    }
+
+    footer .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .botao-topo {
+        right: 15px;
+        bottom: 20px;
+    }
 }
 
 @media screen and (max-width: 361px) {
