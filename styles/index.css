@@ -1,298 +1,302 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f2f2f2;
-    color: #333;
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f2f2;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
 main {
-    flex: 1;
-    width: 80%;
-    margin: 20px auto;
-    padding: 20px;
-    background-color: #fff;
-    min-height: 400px;
-    border-radius: 8px;
-    box-shadow: 2px 2px 7px 4px rgba(66, 62, 62, 0.603);
+  flex: 1;
+  width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  min-height: 400px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 7px 4px rgba(66, 62, 62, 0.603);
 }
 
 main h2 {
-    color: #354a83;
-    font-size: 30px;
-    border-bottom: 2px solid #068a4e;
-    text-align: center;
-    padding: 15px;
-
+  color: #354a83;
+  font-size: 30px;
+  border-bottom: 2px solid #068a4e;
+  text-align: center;
+  padding: 15px;
 }
 
 main h3 {
-    color: #354a83;
-    border-bottom: 2px solid #068a4e;
-    margin-top: 20px;
-    margin-bottom: 10px;
-    padding-bottom: 5px;
+  color: #354a83;
+  border-bottom: 2px solid #068a4e;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
 }
 
 main p {
-    text-align: justify;
-    line-height: 1.5;
-    margin-bottom: 10px;
+  text-align: justify;
+  line-height: 1.5;
+  margin-bottom: 10px;
 }
 
 main ul {
-    margin-left: 30px;
-    margin-bottom: 20px;
-    line-height: 1.8;
+  margin-left: 30px;
+  margin-bottom: 20px;
+  line-height: 1.8;
 }
 
 main a {
-    color: #354a83;
+  color: #354a83;
 }
 
 dl {
-    margin-left: 20px;
+  margin-left: 20px;
 }
 
 dt {
-    font-weight: bold;
-    margin-top: 10px;
+  font-weight: bold;
+  margin-top: 10px;
 }
 
 dd {
-    margin-left: 40px;
+  margin-left: 40px;
 }
 
 pre {
-    background-color: #eee;
-    border: 1px solid #ccc;
-    padding: 10px;
-    margin-bottom: 20px;
-    overflow: auto;
-    border-radius: 5px;
+  background-color: #eee;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 20px;
+  overflow: auto;
+  border-radius: 5px;
 }
 
 hr {
-    margin: 20px 0;
+  margin: 20px 0;
 }
 
 table {
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 0 auto;
-    width: 75%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 0 auto;
+  width: 75%;
 }
 
 table tr:nth-child(even) {
-    background-color: #e6e7e9;
+  background-color: #e6e7e9;
 }
 
 table tbody tr.numeracao {
-    background-color: #666;
-    color: #FFF;
-    font-weight: bold;
+  background-color: #666;
+  color: #fff;
+  font-weight: bold;
 }
 
 table th {
-    color: #fff;
-    padding: 8px;
+  color: #fff;
+  padding: 8px;
 }
 
 table td {
-    padding: 8px;
-    border-bottom: 1px solid #ccc;
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
 }
 
 .botao-topo {
-    position: fixed;
-    right: 30px;
-    bottom: 65px;
-    width: 45px;
-    height: 45px;
-    line-height: 38px;
-    text-align: center;
-    font-size: 24px;
-    text-decoration: none;
-    background-color: #068a4e;
-    color: #fff;
-    border: 2px solid #fff;
-    border-radius: 50%;
+  position: fixed;
+  right: 30px;
+  bottom: 65px;
+  width: 45px;
+  height: 45px;
+  line-height: 38px;
+  text-align: center;
+  font-size: 24px;
+  text-decoration: none;
+  background-color: #068a4e;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 50%;
 }
 
 .botao-topo:hover {
-    background-color: #354a83;
+  background-color: #354a83;
 }
 
 /* Tabela de elementos PREMIS (index.html) */
 .tabela-premis {
-    width: 95%;
+  width: 95%;
 }
 
 section.cards {
-    margin-top: 25px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 25px;
-    width: 100%;
-    
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  width: 100%;
 }
 
 section.cards div {
-    flex: 1 1 230px;
-    max-width: 320px;
-    margin: 0;
-    box-sizing: border-box;
-    padding: 15px;
-    text-align: center;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    padding: 10px;
-    box-shadow: 0px 0px 5px 5px rgba(70, 68, 80, 0.267);
-
+  flex: 1 1 230px;
+  max-width: 320px;
+  margin: 0;
+  box-sizing: border-box;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0px 0px 5px 5px rgba(70, 68, 80, 0.267);
 }
 
 section.cards div img {
-    margin: 10px 0px 10px 0px;
-    height: 250px;
-    width: 250px;
-    border-radius: 50%;
-    object-fit: cover;
-    box-shadow: 5px 5px 12px 5px #575252;
+  margin: 10px 0px 10px 0px;
+  height: 250px;
+  width: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 5px 5px 12px 5px #575252;
 }
 
-section.cards div h1{
-    margin-bottom: 10px;
-    font-size: 35px;
-    color: #51535a;
+section.cards div h1 {
+  margin-bottom: 10px;
+  font-size: 35px;
+  color: #51535a;
 }
 
-section.cards div span{
-    font-size: 18px;
-    color: #62656d;
+section.cards div span {
+  font-size: 18px;
+  color: #62656d;
 }
 
 /* Tablets e celulares */
 @media screen and (max-width: 768px) {
-    main {
-        width: 94%;
-        margin: 15px auto;
-        padding: 15px;
-        word-wrap: break-word;
-    }
+  main {
+    width: 94%;
+    margin: 15px auto;
+    padding: 15px;
+    word-wrap: break-word;
+  }
 
-    main h2 {
-        font-size: 24px;
-    }
+  main h2 {
+    font-size: 24px;
+  }
 
-    main ul {
-        margin-left: 20px;
-    }
+  main ul {
+    margin-left: 20px;
+  }
 
-    table {
-        width: 100%;
-        font-size: 14px;
-    }
+  main .botao-topo {
+    right: 2px;
+    bottom: 10px;
+  }
 
-    table th,
-    table td {
-        padding: 6px;
-    }
+  table {
+    width: 100%;
+    font-size: 14px;
+  }
 
-    /* A tabela PREMIS tem 5 colunas: no celular ela rola para o lado */
-    .tabela-premis {
-        display: block;
-        width: 100%;
-        overflow-x: auto;
-    }
+  table th,
+  table td {
+    padding: 6px;
+  }
 
-    .tabela-premis td {
-        min-width: 140px;
-    }
+  /* A tabela PREMIS tem 5 colunas: no celular ela rola para o lado */
+  .tabela-premis {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
 
-    header.header img {
-        width: 150px;
-        height: 75px;
-    }
+  .tabela-premis td {
+    min-width: 140px;
+  }
 
-    header.header h1 {
-        font-size: 22px;
-    }
+  header.header img {
+    width: 150px;
+    height: 75px;
+  }
 
-    header.header h2 {
-        font-size: 16px;
-    }
+  header.header h1 {
+    font-size: 22px;
+  }
 
-    nav.menu {
-        padding: 6px;
-    }
+  header.header h2 {
+    font-size: 16px;
+  }
 
-    nav.menu a {
-        padding: 10px 8px;
-    }
+  nav.menu {
+    padding: 6px;
+  }
 
-    footer.footer {
-        padding: 20px 20px 80px 20px;
-    }
+  nav.menu a {
+    padding: 10px 8px;
+  }
 
-    footer .footer-content {
-        flex-direction: column;
-        text-align: center;
-    }
+  footer.footer {
+    padding: 20px 20px 80px 20px;
+  }
 
-    .botao-topo {
-        right: 15px;
-        bottom: 20px;
-    }
+  footer .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .botao-topo {
+    right: 15px;
+    bottom: 20px;
+  }
 }
 
 @media screen and (max-width: 361px) {
-    body {
-        margin: 0;
-        padding: 0;
-    }
+  body {
+    margin: 0;
+    padding: 0;
+  }
 
-    main {
-        width: 96%;
-        padding: 25px;
-    }
+  main {
+    width: 96%;
+    padding: 25px;
+  }
 
-    main header {
-        width: 100%;
-        flex-wrap: wrap;
-    }
+  main header {
+    width: 100%;
+    flex-wrap: wrap;
+  }
 
-    main h2 {
-        padding: 15px;
-        margin-bottom: 20px;
-    }
+  main h2 {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
 
-    section.cards div {
+  main .botao-topo {
+    right: 2px;
+    bottom: 10px;
+  }
 
-        padding: 10px;
-        width: 50%;
-    }
+  section.cards div {
+    padding: 10px;
+    width: 50%;
+  }
 
-    section.cards div img {
-        max-width: 150px;
-        max-height: 150px;
-    }
+  section.cards div img {
+    max-width: 150px;
+    max-height: 150px;
+  }
 
-    section.cards div h1 {
-        font-size: 24px;
-    }
+  section.cards div h1 {
+    font-size: 24px;
+  }
 
-    section.cards div span {
-        font-size: 16px;
-    }
-
+  section.cards div span {
+    font-size: 16px;
+  }
 }
-
