@@ -111,8 +111,8 @@ table td {
 
 .botao-topo {
   position: fixed;
-  right: 30px;
-  bottom: 65px;
+  right: 15px;
+  bottom: 45px;
   width: 45px;
   height: 45px;
   line-height: 38px;
@@ -251,8 +251,8 @@ section.cards div span {
   }
 
   .botao-topo {
-    right: 15px;
-    bottom: 20px;
+    margin-right: 15px;
+    margin-bottom: 20px;
   }
 }
 
@@ -275,11 +275,6 @@ section.cards div span {
   main h2 {
     padding: 15px;
     margin-bottom: 20px;
-  }
-
-  main .botao-topo {
-    right: 2px;
-    bottom: 10px;
   }
 
   section.cards div {
